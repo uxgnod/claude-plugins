@@ -1,11 +1,11 @@
 {
-  "name": "memo-says",
+  "name": "dx-plugins",
   "owner": { "name": "Dx" },
-  "description": "memo says — a local-first, git-synced card-notes plugin.",
+  "description": "Dx's Claude Code plugins.",
   "plugins": [
     {
       "name": "memos",
-      "source": "./",
+      "source": "./memos",
       "displayName": "memo says",
       "description": "Manual, local-first, git-synced card notes. Capture with /memos:add, ask with /memos:ask, revisit with /memos:review.",
       "author": { "name": "Dx" },
