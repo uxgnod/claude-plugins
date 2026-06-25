@@ -1,0 +1,8 @@
+{
+  "name": "memos",
+  "displayName": "memo says",
+  "version": "0.1.0",
+  "description": "Manual, local-first, git-synced card notes for your agent. Inspired by flomo; the agent does the analysis.",
+  "author": { "name": "Dx" },
+  "repository": "https://github.com/uxgnod/memos"
+}

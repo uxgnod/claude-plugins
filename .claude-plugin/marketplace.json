@@ -1,0 +1,16 @@
+{
+  "name": "memo-says",
+  "owner": { "name": "Dx" },
+  "description": "memo says — a local-first, git-synced card-notes plugin.",
+  "plugins": [
+    {
+      "name": "memos",
+      "source": "./",
+      "displayName": "memo says",
+      "description": "Manual, local-first, git-synced card notes. Capture with /memos:add, ask with /memos:ask, revisit with /memos:review.",
+      "author": { "name": "Dx" },
+      "category": "productivity",
+      "keywords": ["notes", "flomo", "memo", "knowledge", "local-first"]
+    }
+  ]
+}

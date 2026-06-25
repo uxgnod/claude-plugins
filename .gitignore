@@ -1,0 +1,7 @@
+# Plugin code repo — this is NOT the memos data repo (~/.memos has its own).
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Local end-to-end test data dir (MEMOS_HOME=./.memos-test)
+.memos-test/
